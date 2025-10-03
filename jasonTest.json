@@ -1,0 +1,16 @@
+{
+  "name": "Duck Duck",
+  "age": 500,
+  "isStudent": false,
+  "courses": [
+    {
+      "title": "Hybrid and Power electricity",
+      "credits": 11.6
+    },
+    {
+      "title": "Calculus in Quantum Physics",
+      "credits": 16.3
+    }
+  ],
+  "address": null
+}
